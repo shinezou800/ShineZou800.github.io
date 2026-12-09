@@ -17,6 +17,9 @@ th{color:#666;font-weight:600}
 ul{padding-left:20px;margin:6px 0}
 li{margin:4px 0}
 a{color:#c0392b;text-decoration:none}
+.nav{display:flex;gap:10px;margin:16px 0}
+.nav a{flex:1;text-align:center;padding:12px;border:2px solid #c0392b;border-radius:10px;font-size:17px;font-weight:600}
+.nav a.on{background:#c0392b;color:#fff}
 .summary{background:#faf6f0;border-radius:10px;padding:12px 16px;margin:12px 0}
 .ratio{display:flex;gap:8px;margin:12px 0}
 .ratio div{flex:1;background:#faf6f0;border-radius:10px;padding:10px 4px;text-align:center}
@@ -27,7 +30,7 @@ a{color:#c0392b;text-decoration:none}
 <body>
 <h1>攒股收息 Shine</h1>
 <p class="sub">慢慢攒，长期拿，为退休攒一笔能自己生钱的资产。A股攒股收息＋美股 ETF 定投，双轨并行。</p>
-<p><a href="index.html">介绍</a> · <a href="holdings.html">持仓</a></p>
+<div class="nav"><a href="index.html" class="on">介绍</a><a href="holdings.html">持仓</a></div>
 <h2>我的方法</h2>
 <ul>
 <li>先看股息率够不够线，再看分红能不能持续——两条都过，才进观察池。</li>

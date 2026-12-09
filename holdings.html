@@ -17,6 +17,9 @@ th{color:#666;font-weight:600}
 ul{padding-left:20px;margin:6px 0}
 li{margin:4px 0}
 a{color:#c0392b;text-decoration:none}
+.nav{display:flex;gap:10px;margin:16px 0}
+.nav a{flex:1;text-align:center;padding:12px;border:2px solid #c0392b;border-radius:10px;font-size:17px;font-weight:600}
+.nav a.on{background:#c0392b;color:#fff}
 .summary{background:#faf6f0;border-radius:10px;padding:12px 16px;margin:12px 0}
 .ratio{display:flex;gap:8px;margin:12px 0}
 .ratio div{flex:1;background:#faf6f0;border-radius:10px;padding:10px 4px;text-align:center}
@@ -26,7 +29,7 @@ a{color:#c0392b;text-decoration:none}
 </head>
 <body>
 <h1>持仓 · 攒股收息 Shine</h1>
-<p><a href="index.html">介绍</a> · <a href="holdings.html">持仓</a></p>
+<div class="nav"><a href="index.html">介绍</a><a href="holdings.html" class="on">持仓</a></div>
 <p class="note">模拟盘记录，每月更新一次，不构成投资建议。数据截至 2026-12-09 收盘（美股为 2026-12-08 收盘）。</p>
 <h2>A股收息仓</h2>
 <div class="summary">持仓市值 ¥501,830 · 现金 ¥581,680 · 预期年分红 ¥25,760（税前）· 组合股息率 5.13%</div>
